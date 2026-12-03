@@ -24,6 +24,6 @@ Based in Brazil (UTC-3) with 4+ hours of overlap with US time zones. Open to con
 <sub>Updated daily by a GitHub Action from the npm registry API. Last update: 2026-12-03.</sub>
 <!-- npm:end -->
 
-Upstream contributions: [12 merged PRs to OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+author%3ADavyMassoneto+is%3Amerged) (Claude, Codex and Grok executors, streaming and reasoning fixes) and [2 to pi-web](https://github.com/agegr/pi-web/pulls?q=is%3Apr+author%3ADavyMassoneto+is%3Amerged).
+Upstream contributions: [12 merged PRs to OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+author%3ADavyMassoneto+is%3Amerged), an LLM gateway with 90k+ stars (Claude, Codex and Grok executors, streaming and reasoning fixes) and [2 to pi-web](https://github.com/agegr/pi-web/pulls?q=is%3Apr+author%3ADavyMassoneto+is%3Amerged).
 
 **Contact:** [davy.m.massoneto@gmail.com](mailto:davy.m.massoneto@gmail.com) · [LinkedIn](https://www.linkedin.com/in/davy-massoneto)
