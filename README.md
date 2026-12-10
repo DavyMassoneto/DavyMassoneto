@@ -14,14 +14,14 @@ Based in Brazil (UTC-3) with 4+ hours of overlap with US time zones. Open to con
 <!-- npm:start -->
 | Package | What it does | npm downloads, last 30 days |
 | --- | --- | ---: |
-| [pi-obsidian-memory](https://github.com/DavyMassoneto/pi-obsidian-memory) | Long-term memory for coding agents, stored as Markdown in Obsidian vaults | 2,278 |
-| [opencode-monitor](https://github.com/DavyMassoneto/opencode-monitor) | Wakes the agent when a background command finishes or matches a pattern | 1,095 |
-| [opencode-obsidian-memory](https://github.com/DavyMassoneto/opencode-obsidian-memory) | The same memory model for the OpenCode agent | 830 |
-| [pi-mic](https://github.com/DavyMassoneto/pi-mic) | Voice input for the pi coding agent | 401 |
-| [opencode-vigia](https://github.com/DavyMassoneto/opencode-vigia) | Warns the delegating agent when a subagent stalls or drifts | 310 |
-| **Total** | | **4,914** |
+| [pi-obsidian-memory](https://github.com/DavyMassoneto/pi-obsidian-memory) | Long-term memory for coding agents, stored as Markdown in Obsidian vaults | 2,266 |
+| [opencode-monitor](https://github.com/DavyMassoneto/opencode-monitor) | Wakes the agent when a background command finishes or matches a pattern | 1,100 |
+| [opencode-obsidian-memory](https://github.com/DavyMassoneto/opencode-obsidian-memory) | The same memory model for the OpenCode agent | 835 |
+| [pi-mic](https://github.com/DavyMassoneto/pi-mic) | Voice input for the pi coding agent | 391 |
+| [opencode-vigia](https://github.com/DavyMassoneto/opencode-vigia) | Warns the delegating agent when a subagent stalls or drifts | 311 |
+| **Total** | | **4,903** |
 
-<sub>Updated daily by a GitHub Action from the npm registry API. Last update: 2026-12-09.</sub>
+<sub>Updated daily by a GitHub Action from the npm registry API. Last update: 2026-12-10.</sub>
 <!-- npm:end -->
 
 Upstream contributions: [12 merged PRs to OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+author%3ADavyMassoneto+is%3Amerged), an LLM gateway with 90k+ stars (Claude, Codex and Grok executors, streaming and reasoning fixes) and [2 to pi-web](https://github.com/agegr/pi-web/pulls?q=is%3Apr+author%3ADavyMassoneto+is%3Amerged).
