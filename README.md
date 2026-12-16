@@ -14,12 +14,12 @@ Based in Brazil (UTC-3) with 4+ hours of overlap with US time zones. Open to con
 <!-- npm:start -->
 | Package | What it does | npm downloads, last 30 days |
 | --- | --- | ---: |
-| [pi-obsidian-memory](https://github.com/DavyMassoneto/pi-obsidian-memory) | Long-term memory for coding agents, stored as Markdown in Obsidian vaults | 2,378 |
-| [opencode-obsidian-memory](https://github.com/DavyMassoneto/opencode-obsidian-memory) | The same memory model for the OpenCode agent | 1,473 |
-| [opencode-monitor](https://github.com/DavyMassoneto/opencode-monitor) | Wakes the agent when a background command finishes or matches a pattern | 1,153 |
-| [pi-mic](https://github.com/DavyMassoneto/pi-mic) | Voice input for the pi coding agent | 433 |
-| [opencode-vigia](https://github.com/DavyMassoneto/opencode-vigia) | Warns the delegating agent when a subagent stalls or drifts | 332 |
-| **Total** | | **5,769** |
+| [pi-obsidian-memory](https://github.com/DavyMassoneto/pi-obsidian-memory) | Long-term memory for coding agents, stored as Markdown in Obsidian vaults | 2,402 |
+| [opencode-obsidian-memory](https://github.com/DavyMassoneto/opencode-obsidian-memory) | The same memory model for the OpenCode agent | 1,488 |
+| [opencode-monitor](https://github.com/DavyMassoneto/opencode-monitor) | Wakes the agent when a background command finishes or matches a pattern | 1,158 |
+| [pi-mic](https://github.com/DavyMassoneto/pi-mic) | Voice input for the pi coding agent | 426 |
+| [opencode-vigia](https://github.com/DavyMassoneto/opencode-vigia) | Warns the delegating agent when a subagent stalls or drifts | 334 |
+| **Total** | | **5,808** |
 
 <sub>Updated daily by a GitHub Action from the npm registry API. Last update: 2026-12-16.</sub>
 <!-- npm:end -->
